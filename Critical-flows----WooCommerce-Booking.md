@@ -1,14 +1,14 @@
 
 User | Area | Flow Name | Testing Steps
 -- | -- | -- | --
-Merchant | Installation | Can activate the plugin without any error | [Doc](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#can-activate-the-plugin-without-any-error)
-Merchant | Installation | Can see error/message when core plugin (WooCommece) is not active |  
-Merchant | Installation | Booking extension-related tabs and setting in the dashboard |  
-Merchant | Product | Can create Booking product | 
-Marchant | Product | Can create Booking with duration -  'Fixed block of' |  
-Marchant | Product | Can create Booking with duration - 'Customer defined blocks of' |  
-Marchant | Product | Can create Booking with Different Calendar Display Mode | 
-Shopper | Product | Can open Calendar on click in frontend |  
+Merchant | Installation | Can activate the plugin without any error | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#can-activate-the-plugin-without-any-error)
+Merchant | Installation | Can see message when core plugin (WooCommece) is not active | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#can-see-message-when-core-plugin-woocommece-is-not-active) 
+Merchant | Installation | Booking extension-related tabs and setting in the dashboard | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#booking-extension-related-tabssetting-in-the-dashboard)
+Merchant | Product | Can create Booking product | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#can-create-booking-product)
+Marchant | Product | Can create Booking with duration -  'Fixed block of' | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#can-create-booking-with-duration----fixed-block-of)
+Marchant | Product | Can create Booking with duration - 'Customer defined blocks of' |  [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#can-create-booking-with-duration-customer-defined-blocks-of)
+Marchant | Product | Can create Booking with Different Calendar Display Mode |[Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#can-create-booking-with-different-calendar-display-mode)
+Shopper | Product | Can open Calendar on click in frontend |[Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#can-open-calendar-on-click-in-frontend)
 
 
 
