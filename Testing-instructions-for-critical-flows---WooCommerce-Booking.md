@@ -1,0 +1,120 @@
+
+## Can activate the plugin without any error
+
+The plugin should be installed and activated without any error or trouble.
+1. Download the Plugin zip from Woo account or Github
+2. Install the plugin zip in the Plugin Uploader screen of store
+
+***
+
+
+## Can see message when core plugin (WooCommece) is not active
+
+<Details> <Summary> Screenshot </Summary> 
+
+![Screenshot 2023-06-22 at 7 57 53 PM](https://github.com/ankitguptaindia/sample/assets/6384299/dd2fac04-0864-4d08-84e8-79965e9f396c)
+
+</Details> 
+
+As this plugin is an extension of WooCommerce so plugin should check the active status of WooCommerce when activating.
+If Woocommerce is not Active then it should give Notice in the admin area to Activate WC first.
+
+***
+
+
+## Booking extension-related tabs/setting in the dashboard
+
+After activating the Booking extension, below listed tabs should appear in Dashboard.
+
+1. Go to WP-ADMIN
+2. Click on the Booking Tab
+
+<Details> <Summary> Screenshot </Summary> 
+
+![Screenshot 2023-06-22 at 8 00 13 PM](https://github.com/ankitguptaindia/sample/assets/6384299/143d5ba7-b62c-4179-962e-adb440be6a79)
+
+</Details> 
+
+- All Bookings
+- Resources
+- Add Booking
+- Calendar
+- Send Notifications
+- Settings
+
+
+***
+
+## Can create Booking product
+
+Admin should able to create Booking products WooCommerce Product Section
+
+1. Click on Products > Add New 
+3. Add Product name and description
+4. Select the " Bookable Product" option from the 'Product data' dropdown
+5. Add all required details in related fields 
+6. Publish the product
+
+
+***
+
+## Can create Booking with duration -  'Fixed block of' 	
+
+Select option 'Fixed block of'  + Duration + Unit (Day(s) / Month(s) / Hour(s) / Minute(s))
+
+In Frontend, Block should available as per the setting set in the backend.
+
+
+***
+
+## Can create Booking with duration 'Customer defined blocks of' 
+
+1. Select option 'Customer defined blocks of'  + Duration + Unit (Day(s) / Month(s) / Hour(s) / Minute(s))
+
+2. Set Minimum duration & Maximum duration (The min/max allowed duration the user can input.)
+
+In Frontend, Block should available as per the setting set in the backend.
+
+For example. if the Settings are as follows - 
+
+Booking duration - Customer defined blocks of - 1 Day(s)
+Minimum duration - 2
+Maximum duration - 4 
+
+1. Then the user can select a minimum of 2 days, or a maximum of 4 days, or 3 days as well. 
+
+2. When selecting 4 days as a duration. The calendar should auto-select 4 days as highlighted. 
+
+<Details> <Summary> Screenshot </Summary> 
+
+![Screenshot 2023-06-22 at 8 51 23 PM](https://github.com/ankitguptaindia/sample/assets/6384299/24c30608-9183-462f-9756-24cacf8b18ed)
+
+</Details>
+
+
+***
+
+## Can create Booking with Different Calendar Display Mode 
+
+Choose how the calendar is displayed on the booking form to the shopper.  
+- Calendar always visible 
+- Display calendar on click
+
+
+***
+
+## Can open Calendar on click in frontend 
+
+1. Make the booking setting as 'Display calendar on click'
+2. As a shopper, in the frontend the calendar should open on click 
+
+<Details> <Summary> Screenshot </Summary> 
+
+| Setting | Frontend |
+|--------|--------|
+|![Screenshot 2023-06-22 at 9 23 37 PM](https://github.com/ankitguptaindia/sample/assets/6384299/321f4f76-928c-4f8d-88e6-7450e9dea025)|![Screenshot 2023-06-22 at 9 24 51 PM](https://github.com/ankitguptaindia/sample/assets/6384299/41c7a5c2-a2f0-42b3-8461-27d63b44b0b8)|
+
+</Details> 
+
+
+
