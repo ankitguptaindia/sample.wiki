@@ -1,5 +1,5 @@
 
-User | Area | Flow Name | Testing Steps
+User | Area | Flow Name | Testing instructions
 -- | -- | -- | --
 Merchant | Installation | Can activate the plugin without any error | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#can-activate-the-plugin-without-any-error)
 Merchant | Installation | Can see message when core plugin (WooCommece) is not active | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#can-see-message-when-core-plugin-woocommece-is-not-active) 
