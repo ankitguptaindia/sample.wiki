@@ -117,4 +117,18 @@ Choose how the calendar is displayed on the booking form to the shopper.
 </Details> 
 
 
+***
 
+## Can make a booking with an Hour/Day/Month/Minute slot
+
+1. Log in as a shopper 
+2. Open the booking product and select the slot
+3. Add slot to cart and checkout
+4. Shopper receive an email with booking details
+5. Shopper can find Booking details in My Account > Booking 
+
+<Details> <Summary> Screenshot </Summary>
+
+![image](https://github.com/ankitguptaindia/sample/assets/6384299/13965616-6bb6-4802-bdf9-ceaa42cd2be6)
+
+</Details> 
