@@ -1,3 +1,6 @@
+# Please follow the below instructions to execute/run cases mentioned in the critical flow.
+
+
 
 ## Can activate the plugin without any error
 
