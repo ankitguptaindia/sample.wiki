@@ -132,3 +132,21 @@ Choose how the calendar is displayed on the booking form to the shopper.
 ![image](https://github.com/ankitguptaindia/sample/assets/6384299/13965616-6bb6-4802-bdf9-ceaa42cd2be6)
 
 </Details> 
+
+***
+
+## Create Booking which requires confirmation: 
+
+1. Create a Booking product and fill in all details in the bookings fields
+2. Check the setting checkbox 'Requires confirmation?'
+3. Save all settings
+
+***
+
+## Book a slot that requires confirmation
+
+1. Shopper book a slot that requires confirmation
+2. Receive an email about the pending confirmation
+3. Receive an email booking confirmation when confirmed by Marchant
+
+***
