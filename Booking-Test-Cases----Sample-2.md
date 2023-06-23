@@ -3,7 +3,11 @@
 Title | Description
 -- | --
 Check - Plugin Installation and Activation | Plugin should be installed and activated without any error or trouble.
-Check - Plugin should check the core plugin to be installed. | As this plugin is an extension of WooCommerce so plugin should check the active status of WooCommerce when activating.
+Check - Plugin should check the core plugin to be installed. | <details><summary>Collapsible Content</summary><p>
+1. Download Plugin zip from Woo account or Github
+2. Install plugin zip in Plugin Uploader screen
+</p>
+</details>
 Check Booking extension-related tabs and settings should appear in the wp-admin dashboard | After activating the Booking extension, below listed tabs should appear in Dashboard. Booking- All Bookings- Resources- Add Booking- Calendar- Send Notifications- Settings
 Check for Booking type product creations | Admin should able to create Booking products WooCommerce Products Section
 Check for - "General -> Booking duration" Settings. ('Fixed block of' ) | A block should be available according to the value used in the setting.
@@ -20,5 +24,6 @@ Availability Settings - Maximum block bookable | This setting is being used for 
 Availability Setting - Buffering Period | By using this Setting. Users can keep a buffer between bookings.
 Availability Setting - Buffering Period > Adjacent Buffering | By using this Setting. Users can keep a buffer between bookings as adjacently (before and after Bookings).
 Availability Setting - All dates are -> available by default | This option allows you to set available by default or not available by default. Available by default means all blocks are available and you can specifically turn some off with rules, where not available by default means all blocks are not available and must be turned on through availability rules.
-Availability Setting - All dates are -> not-available by default | This option allows you to set available by default or not available by default. Available by default means all blocks are available and you can specifically turn some off with rules, where not available by default means all blocks are not available and must be turned on through availability rules.
+Availability Setting - All dates are -> not-available by default | This option allows you to set available by default or not available by default. Available by default means all blocks are available and you can specifically turn some off with rules, where not available by default means all blocks are not available and must be turned on through availability rules. |
+
 
