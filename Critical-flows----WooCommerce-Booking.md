@@ -12,6 +12,11 @@ Shopper | Product | Open Calendar on click in frontend |[Refer](https://github.c
 Shopper | Product | Make booking with Hour/Day/Month/Minute slot | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#can-make-a-booking-with-an-hourdaymonthminute-slot)
 Shopper | Product | Order completed and receive email for new order with booking details | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#can-make-a-booking-with-an-hourdaymonthminute-slot)
 Shopper | Product | Booking details appears in My Account > Booking | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#can-make-a-booking-with-an-hourdaymonthminute-slot)
+Marchant | Product | Create Booking which requires confirmation | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#create-booking-which-requires-confirmation)
+Shopper | Product | Book a slot that requires confirmation | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#book-a-slot-that-requires-confirmation)
+Marchant | Product | Receive an email of pending booking details for confirmation | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#book-a-slot-that-requires-confirmation)
+Shopper | Product | Confirmation of pending booking email | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#book-a-slot-that-requires-confirmation)
+
 
 
 
