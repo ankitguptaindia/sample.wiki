@@ -1,7 +1,5 @@
 # Please follow the below instructions to execute/run cases mentioned in the critical flow.
 
-
-
 ## Can activate the plugin without any error
 
 The plugin should be installed and activated without any error or trouble.
@@ -63,23 +61,26 @@ After activating the Booking extension, below listed tabs should appear in Dashb
 
 ## Can create Booking product
 
-Admin should able to create Booking products WooCommerce Product Section
+Admin should able to create Booking products in WooCommerce Product Section
 
 1. Click on Products > Add New 
-3. Add Product name and description
-4. Select the "Bookable Product" option from the 'Product data' dropdown
-5. Add all required details in related fields 
-6. Publish the product
+2. Add product name and description
+3. Select the "Bookable product" option from the 'Product data' dropdown
+4. Add all required details like Booking duration, Availability details, cost, etc according to requirement 
+5. Publish the product
 
+Refer this [documentation](https://woocommerce.com/document/woocommerce-bookings-store-manager-guide/#section-1) for booking setting.
 
+**Expected Result-** Booking should be created as per the setting used in product details. 
 ***
 
 ## Can create Booking with duration -  'Fixed block of' 	
 
 Select option 'Fixed block of'  + Duration + Unit (Day(s) / Month(s) / Hour(s) / Minute(s))
 
-In Frontend, Block should available as per the setting set in the backend.
+**Expected Result-**
 
+In Frontend, block should available as per the setting set in the booking details.
 
 ***
 
@@ -91,15 +92,14 @@ In Frontend, Block should available as per the setting set in the backend.
 
 In Frontend, Block should available as per the setting set in the backend.
 
-For example. if the Settings are as follows - 
+***For example, if the settings are as follows -***
 
 Booking duration - Customer defined blocks of - 1 Day(s)
-Minimum duration - 2
-Maximum duration - 4 
 
-1. Then the user can select a minimum of 2 days, or a maximum of 4 days, or 3 days as well. 
+ - Minimum duration - 2
 
-2. When selecting 4 days as a duration. The calendar should auto-select 4 days as highlighted. 
+ - Maximum duration - 4 
+
 
 <Details> <Summary> Screenshot </Summary> 
 
@@ -107,6 +107,10 @@ Maximum duration - 4
 
 </Details>
 
+**Expected Result-** 
+1. The user can select a minimum of 2 days, or a maximum of 4 days, or 3 days as well. 
+
+2. When selecting 4 days as a duration. The calendar should auto-select 4 days as highlighted. 
 
 ***
 
