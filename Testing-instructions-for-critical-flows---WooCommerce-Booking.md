@@ -5,8 +5,13 @@
 ## Can activate the plugin without any error
 
 The plugin should be installed and activated without any error or trouble.
+
+**Steps:**
+
 1. Download the Plugin zip from Woo account or Github
 2. Install the plugin zip in the Plugin Uploader screen of store
+
+**Expected Result:** Plugin should install without any errors. 
 
 ***
 
@@ -19,17 +24,21 @@ The plugin should be installed and activated without any error or trouble.
 
 </Details> 
 
+
 As this plugin is an extension of WooCommerce so plugin should check the active status of WooCommerce when activating.
 If Woocommerce is not Active then it should give Notice in the admin area to Activate WC first.
+
+**Expected Result-** 
+
+Message should be appear for admin to activate the core plugin.
 
 ***
 
 
-## Booking extension-related tabs/setting in the dashboard
+## Booking extension-related tabs/setting in the dashboard  
 
-After activating the Booking extension, below listed tabs should appear in Dashboard.
 
-1. Go to WP-ADMIN
+1. Go to Dashboard
 2. Click on the Booking Tab
 
 <Details> <Summary> Screenshot </Summary> 
@@ -38,13 +47,17 @@ After activating the Booking extension, below listed tabs should appear in Dashb
 
 </Details> 
 
+
+**Expected Result-**
+
+After activating the Booking extension, below listed tabs should appear in Dashboard.
+
 - All Bookings
 - Resources
 - Add Booking
 - Calendar
 - Send Notifications
 - Settings
-
 
 ***
 
@@ -54,7 +67,7 @@ Admin should able to create Booking products WooCommerce Product Section
 
 1. Click on Products > Add New 
 3. Add Product name and description
-4. Select the " Bookable Product" option from the 'Product data' dropdown
+4. Select the "Bookable Product" option from the 'Product data' dropdown
 5. Add all required details in related fields 
 6. Publish the product
 
