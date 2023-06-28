@@ -1,5 +1,5 @@
 
-User | Area | Flow Name | Testing instructions
+User Type | Flow Area | Flow Name | Testing instructions
 -- | -- | -- | --
 Merchant | Installation | Can activate the plugin without any error | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#can-activate-the-plugin-without-any-error)
 Merchant | Installation | Can see message when core plugin (WooCommece) is not active | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#can-see-message-when-core-plugin-woocommece-is-not-active) 
@@ -16,9 +16,6 @@ Marchant | Product | Create Booking which requires confirmation | [Refer](https:
 Shopper | Product | Book a slot that requires confirmation | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#book-a-slot-that-requires-confirmation)
 Marchant | Product | Receive an email of pending booking details for confirmation | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#book-a-slot-that-requires-confirmation)
 Shopper | Product | Confirmation of pending booking email | [Refer](https://github.com/ankitguptaindia/sample/wiki/Testing-instructions-for-critical-flows---WooCommerce-Booking#book-a-slot-that-requires-confirmation)
-
-
-
 
  
 
