@@ -7,9 +7,9 @@ The plugin should be installed and activated without any error or trouble.
 **Steps:**
 
 1. Download the Plugin zip from Woo account or Github
-2. Install the plugin zip in the Plugin Uploader screen of store
+2. Install the plugin zip in the Plugin Uploader screen of the store
 
-**Expected Result:** Plugin should install without any errors. 
+**Expected Result-** Plugin should install without any errors. 
 
 ***
 
@@ -28,7 +28,7 @@ If Woocommerce is not Active then it should give Notice in the admin area to Act
 
 **Expected Result-** 
 
-Message should be appear for admin to activate the core plugin.
+A message should appear for the admin to activate the core plugin.
 
 ***
 
@@ -61,12 +61,12 @@ After activating the Booking extension, below listed tabs should appear in Dashb
 
 ## Can create Booking product
 
-Admin should able to create Booking products in WooCommerce Product Section
+Admin should be able to create Booking products in WooCommerce Product Section
 
 1. Click on Products > Add New 
 2. Add product name and description
 3. Select the [Bookable product](https://woocommerce.com/document/woocommerce-bookings-store-manager-guide/#section-1) option from the 'Product data' dropdown
-4. Add all required details like Booking duration, [Availability details](https://woocommerce.com/document/woocommerce-bookings-store-manager-guide/#availability), [cost](https://woocommerce.com/document/woocommerce-bookings-store-manager-guide/#costs-for-bookable-products), etc according to requirement 
+4. Add all required details like Booking duration, [Availability details](https://woocommerce.com/document/woocommerce-bookings-store-manager-guide/#availability), [cost](https://woocommerce.com/document/woocommerce-bookings-store-manager-guide/#costs-for-bookable-products), etc according to the requirement 
 5. Publish the product
 
 
@@ -80,7 +80,7 @@ Select option 'Fixed block of'  + Duration + Unit (Day(s) / Month(s) / Hour(s) /
 
 **Expected Result-**
 
-In Frontend, block should available as per the setting set in the booking details.
+In Frontend, block should be available as per the setting set in the booking details.
 
 ***
 
@@ -92,7 +92,7 @@ In Frontend, block should available as per the setting set in the booking detail
 
 In Frontend, Block should available as per the setting set in the backend.
 
-***For example, if the settings are as follows -***
+***For example, if the settings are as follows-***
 
 Booking duration - Customer defined blocks of - 1 Day(s)
 
@@ -121,13 +121,13 @@ Choose how the calendar is displayed on the booking form to the shopper.
 - Display calendar on click
 
 **Expected Result-** 
-- By default, the calendar is set to always show. So calendar should apper on page load in frotend.
+- By default, the calendar is set to always show. So the calendar should appear on page load in frontend.
 
 ***
 
 ## Can open Calendar on click in frontend 
 
-1. Make the booking setting as 'Display calendar on click'
+1. Make the booking setting 'Display calendar on click'
 2. As a shopper, in the frontend the calendar should open on click 
 
 <Details> <Summary> Screenshot </Summary> 
@@ -160,7 +160,7 @@ Choose how the calendar is displayed on the booking form to the shopper.
 
 **Expected Result-** 
 
-Shopper can make booking without any error.
+Shopper can make booking without any errors.
 
 ***
 
@@ -182,6 +182,6 @@ Shopper can make booking without any error.
 
 **Expected Result-** 
 
-Shopper can make booking and checkout page should have 'Subject to confirmation' and 'Request Confirmation' button. 
+Shopper can make booking and checkout page should have 'Subject to confirmation' and 'Request Confirmation' buttons. 
 
 ***
