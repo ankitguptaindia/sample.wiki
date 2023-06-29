@@ -65,11 +65,11 @@ Admin should able to create Booking products in WooCommerce Product Section
 
 1. Click on Products > Add New 
 2. Add product name and description
-3. Select the "Bookable product" option from the 'Product data' dropdown
-4. Add all required details like Booking duration, Availability details, cost, etc according to requirement 
+3. Select the [Bookable product](https://woocommerce.com/document/woocommerce-bookings-store-manager-guide/#section-1) option from the 'Product data' dropdown
+4. Add all required details like Booking duration, [Availability details](https://woocommerce.com/document/woocommerce-bookings-store-manager-guide/#availability), [cost](https://woocommerce.com/document/woocommerce-bookings-store-manager-guide/#costs-for-bookable-products), etc according to requirement 
 5. Publish the product
 
-Refer this [documentation](https://woocommerce.com/document/woocommerce-bookings-store-manager-guide/#section-1) for booking setting.
+
 
 **Expected Result-** Booking should be created as per the setting used in product details. 
 ***
@@ -120,6 +120,8 @@ Choose how the calendar is displayed on the booking form to the shopper.
 - Calendar always visible 
 - Display calendar on click
 
+**Expected Result-** 
+- By default, the calendar is set to always show. So calendar should apper on page load in frotend.
 
 ***
 
@@ -136,6 +138,9 @@ Choose how the calendar is displayed on the booking form to the shopper.
 
 </Details> 
 
+**Expected Result-** 
+
+- When setting is set to -'Display calendar on click' calendar should open on click.
 
 ***
 
@@ -153,6 +158,10 @@ Choose how the calendar is displayed on the booking form to the shopper.
 
 </Details> 
 
+**Expected Result-** 
+
+Shopper can make booking without any error.
+
 ***
 
 ## Create Booking which requires confirmation: 
@@ -161,6 +170,8 @@ Choose how the calendar is displayed on the booking form to the shopper.
 2. Check the setting checkbox 'Requires confirmation?'
 3. Save all settings
 
+**Expected Result-** Booking should have 'Check Availbility' button below on the calendar. 
+
 ***
 
 ## Book a slot that requires confirmation
@@ -168,5 +179,9 @@ Choose how the calendar is displayed on the booking form to the shopper.
 1. Shopper book a slot that requires confirmation
 2. Receive an email about the pending confirmation
 3. Receive an email booking confirmation when confirmed by Marchant
+
+**Expected Result-** 
+
+Shopper can make booking and checkout page should have 'Subject to confirmation' and 'Request Confirmation' button. 
 
 ***
