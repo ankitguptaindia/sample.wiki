@@ -47,8 +47,8 @@ The plugin should be installed without any error.
 
 Upon successful activation, a banner should be displayed in the header area.
 
-1. The banner text should read: "Congratulations, the ClassifAI plugin is now activated.
-1. The banner should include a button labeled 'Start Setup'.
+1. The banner text should have: "Congratulations, the ClassifAI plugin is now activated".
+1. The banner should include a button labelled 'Start Setup'.
 
 
 ***
@@ -56,10 +56,10 @@ Upon successful activation, a banner should be displayed in the header area.
 ***
 
 
-## 
+## NLU - Classify content Setting Check
 
 
-**Steps:**
+**Steps:** 
 
 
 **Expected Result-** 
