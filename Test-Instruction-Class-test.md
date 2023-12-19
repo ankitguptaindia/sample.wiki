@@ -56,20 +56,47 @@ Upon successful activation, a banner should be displayed in the header area.
 ***
 
 
-## NLU - Classify content Setting Check
-
-
-**Steps:** 
-
-
-**Expected Result-** 
-
-***
-
-## 
-
+### NLU - Classify Content Setting Check - Admin Screen Settings
 
 **Steps:**
 
+1. Navigate to WP Dashboard > Tools > ClassifAI > Language Processing > IBM Watson > Natural Language Understanding Screen.
+2. Check the setting 'Classify Content'.
+3. Scroll to the bottom of the setting page and enable the setting 'Post Types to Classify'.
+4. Select 'Post' and 'Pages'.
+5. Enable checkbox for 'Category' and select 'Watson Category' from the dropdown.
+6. Save the setting by clicking the 'Save Changes' button.
 
-**Expected Result-** 
+
+**Expected Result:**
+
+1. The 'Classify Content' setting should be visible.
+2. The 'Post Types to Classify' setting should be present at the bottom of the page.
+3. 'Post' and 'Pages' should be selectable options for content classification.
+4. After saving changes, there should be a success message indicating that the changes were saved successfully.
+5. The settings should persist after saving, and the selected post types should remain enabled.
+
+
+***
+
+### NLU - Classify Content Setting Check - Setting Output on Post/Page Screen
+
+**Steps:**
+
+1. Navigate to WP Dashboard > Tools > ClassifAI > Language Processing > IBM Watson > Natural Language Understanding Screen.
+2. Check the setting 'Classify Content'.
+3. Scroll to the bottom of the setting page and enable the setting 'Post Types to Classify'.
+4. Select 'Post' and 'Pages'.
+5. Enable checkbox for 'Category' and select 'Watson Category' from the dropdown.
+6. Save the setting by clicking the 'Save Changes' button.
+
+**Expected Result:**
+
+1. Navigate to WP Dashboard > Pages or Posts
+2. Open any Post/Page or create a new Post/Page
+3. Look at Post/Page editor right-hand sidebar section
+4. 'Watson Categories' section should appear. 
+
+
+***
+
