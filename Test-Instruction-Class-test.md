@@ -58,6 +58,8 @@ Upon successful activation, a banner should be displayed in the header area.
 
 ### NLU - Classify Content Setting Check - Admin Screen Settings
 
+The objective of this test case is to ensure the functionality and configuration of the NLU (Natural Language Understanding) - Classify Content settings on the admin screen.
+
 **Steps:**
 
 1. Navigate to WP Dashboard > Tools > ClassifAI > Language Processing > IBM Watson > Natural Language Understanding Screen.
@@ -80,6 +82,8 @@ Upon successful activation, a banner should be displayed in the header area.
 ***
 
 ### NLU - Classify Content Setting Check - Setting Output on Post/Page Screen
+
+The objective of this test case is to ensure the functionality and configuration of the NLU (Natural Language Understanding) - Classify Content settings on the page and post screen.
 
 **Steps:**
 
