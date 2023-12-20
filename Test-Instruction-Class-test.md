@@ -104,3 +104,53 @@ The objective of this test case is to ensure the functionality and configuration
 
 ***
 
+### NLU - Verify Setting 'Enable Role-Based Access'
+
+**Steps:**
+
+1. Navigate to WP Dashboard > Tools > ClassifAI > Language Processing > IBM Watson > Natural Language Understanding Screen.
+2. Check the setting 'Enable Role-Based Access'.
+3. The user role list should open, displaying all WP roles.
+4. Enable a user role (for example editor) to use the Classify setting.
+5. Save the setting.
+
+
+**Expected Result:**
+
+After saving the setting, only the allowed user role (for example: editor)should have access to the Classify setting on the page/post edit screen.
+
+***
+
+### NLU - Verify Setting 'Enable Role-Based Access' for User Side
+
+**Steps:**
+
+1. Follow the steps from the previous test case: "NLU - Verify Setting 'Enable Role-Based Access.'"
+2. Create a new user with the editor user role.
+3. Create or edit a page/post using the newly created user.
+4. Observe the ClassifAI section in the sidebar.  
+
+**Expected Result:**
+
+A user with the editor role should be able to see the ClassifAI settings in the sidebar when creating or editing a page/post.
+
+
+***
+
+### Negative Test Case: NLU - Verify Setting 'Enable Role-Based Access' from User Side
+
+**Steps:**
+
+1. Follow the steps from the previous test case: "NLU - Verify Setting 'Enable Role-Based Access.'"
+2. 'Enable Role-Based Access' setting is unchecked for the editor role.
+3. Create a new user with the editor user role.
+4. Create or edit a page/post using the newly created user.
+5. Observe the ClassifAI section in the sidebar.
+
+**Expected Result:**
+
+A user with the editor role should not be able to see the ClassifAI settings in the sidebar when creating or editing a page/post since the editor role is not checked in the 'Enable Role-Based Access' setting.
+
+***
+
+
