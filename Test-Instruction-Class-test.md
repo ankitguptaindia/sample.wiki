@@ -154,3 +154,22 @@ A user with the editor role should not be able to see the ClassifAI settings in 
 ***
 
 
+### NLU - Verify Setting "Enable User-Based Access" for Classifying Content on Page/Posts
+
+**Steps:**
+
+1. Navigate to WP Dashboard > Tools > ClassifAI > Language Processing > IBM Watson > Natural Language Understanding Screen.
+2. Check the setting "Enable User-Based Access."
+3. Option to select users will be displayed. 
+4. Select a user to enable for Classifying Content.
+5. Save the setting.
+6. Log in with the selected user account.
+7. Create or edit a page/post.
+8. Observe the ClassifAI section in the sidebar.
+
+**Expected Result:**
+
+After saving the setting and logging in with the selected user account, the user should be able to see the ClassifAI settings in the sidebar when creating or editing a page/post.
+
+***
+
