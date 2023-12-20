@@ -173,3 +173,20 @@ After saving the setting and logging in with the selected user account, the user
 
 ***
 
+### NLU - Verify Setting "Enable User-Based Opt-Out" for opting out Classifying feature.
+
+**Steps:**
+
+1. Navigate to WP Dashboard > Tools > ClassifAI > Language Processing > IBM Watson > Natural Language Understanding Screen.
+2. Check the setting "Enable User-Based Opt-Out."
+3. Save the setting.
+4. Log in with any other user account.
+5. Go to the user profile page for the selected user.
+6. Look for the option to opt-out from Classifying Content. 
+
+**Expected Result:**
+
+1. After saving the setting and logging in with the selected user account, the user should be able to see an option to opt-out from Classifying Content on their user profile page.
+2. After enabling the setting 'Opt out of using the classify content feature.' user should not see the ClassifAI features on edit/new post/page. 
+
+***
