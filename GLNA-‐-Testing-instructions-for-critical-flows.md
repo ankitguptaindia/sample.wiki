@@ -44,6 +44,26 @@ Ensure seamless activation of the "Google Listing and Ads" plugin on the WP stor
 
 ***
 
+Check 'Google Listings and Ads' related tabs and settings should appear on the Dashboard. 
+
+**Objective:**
+Following the activation of the 'Google Listings and Ads' plugin, specific tabs and settings should be visible within the wp-admin dashboard to facilitate further configuration and usage.
+
+**Steps:**
+
+Successfully activate the plugin following the provided steps in the previous case.
+
+**Expected Result:**
+
+1. 'Get Started' tab should be visible just below the Plugin Name in the Plugin listing page.
+2. Under WP Dashboard > Marketing, the 'Google Listings & Ads' Tab should now be present.
+3. Clicking on the 'Google Listings & Ads' Tab should lead to the appearance of an onboarding screen, guiding the user through the initial setup process. 
+
+![Screenshot 2024-01-18 at 9 45 07 PM](https://github.com/ankitguptaindia/sample/assets/6384299/b85a5961-9268-4188-b42e-ae3d257c2497)
+
+***
+
+
 
 
 
