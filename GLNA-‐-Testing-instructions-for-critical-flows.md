@@ -219,6 +219,19 @@ Following the activation of the 'Google Listings and Ads' plugin, specific tabs 
 
 ***
 
+### Test Case - Verify the ability to navigate back to the previous step. 
+
+**Steps:**
+
+Navigate to the 'Configure Product Listings' section and Click back to 'Set up your accounts' step
+
+**Expected Result:**
+
+1. Confirm the presence of a top navigation bar.
+2. Ensure successful navigation back to the previous step.
+3. Validate that all relevant information and configurations are retained when navigating back.
+
+*** 
 
 
 
