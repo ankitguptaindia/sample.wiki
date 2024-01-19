@@ -1,4 +1,8 @@
-# Please follow the below instructions to execute/run cases mentioned in the critical flow.
+
+
+***
+### Please follow the below instructions to execute/run cases mentioned in the critical flow.
+***
 
 ### Marchant can activate the plugin without any error/trouble on the WP store
 
@@ -26,7 +30,7 @@ Ensure seamless activation of the "Google Listing and Ads" plugin on the WP stor
 
 ***
 
-### Compatibility Check: Ensuring WooCommerce Presence
+### Verify that the plugin appropriately checks the active status of WooCommerce during activation. 
 
 **Objective:** Verify that the plugin appropriately checks the active status of WooCommerce during activation, providing a notification if WooCommerce is not installed or active. Additionally, ensure that no fatal errors occur if WooCommerce is not activated.
 
@@ -40,18 +44,23 @@ Ensure seamless activation of the "Google Listing and Ads" plugin on the WP stor
 1. If WooCommerce is not installed or active, the plugin should display a notice in the admin area instructing the user to activate WooCommerce first.
 2. Importantly, no fatal errors should occur. 
 
+<Details> 
+
 ![Screenshot 2024-01-18 at 9 30 57 PM](https://github.com/ankitguptaindia/sample/assets/6384299/0f4fbee9-2788-4d75-96fe-39ca585c5286)
+
+</Details> 
 
 ***
 
-Check 'Google Listings and Ads' related tabs and settings should appear on the Dashboard. 
+### Check 'Google Listings and Ads' related tabs and settings should appear on the Dashboard. 
 
 **Objective:**
+
 Following the activation of the 'Google Listings and Ads' plugin, specific tabs and settings should be visible within the wp-admin dashboard to facilitate further configuration and usage.
 
 **Steps:**
 
-Successfully activate the plugin following the provided steps in the previous case.
+1. Successfully activate the plugin following the provided steps in the previous case.
 
 **Expected Result:**
 
@@ -59,9 +68,139 @@ Successfully activate the plugin following the provided steps in the previous ca
 2. Under WP Dashboard > Marketing, the 'Google Listings & Ads' Tab should now be present.
 3. Clicking on the 'Google Listings & Ads' Tab should lead to the appearance of an onboarding screen, guiding the user through the initial setup process. 
 
+<Details> 
+
 ![Screenshot 2024-01-18 at 9 45 07 PM](https://github.com/ankitguptaindia/sample/assets/6384299/b85a5961-9268-4188-b42e-ae3d257c2497)
 
+</Details> 
+
 ***
+
+### Verify the plugin-related information and the setup initiation option on the onboarding screen
+
+**Objective:** On the onboarding screen, feature an introductory video with a play/pause icon and an active 'Start Listing Product' button.
+
+**Steps:**
+
+1. Navigate to WP Dashboard > Marketing > Click on 'Google Listing & Ads' button.
+
+<Details> 
+
+![Screenshot 2024-01-19 at 9 21 16 PM](https://github.com/ankitguptaindia/sample/assets/6384299/c22b6a5a-7e55-4f72-aa8d-8469618e9537)
+
+</Details> 
+
+**Expected Result:**
+
+1. Display an Intro Video with Play/Pause functionality.
+2. Ensure smooth video playback.
+3. Confirm the 'Start Listing Product' button is in an active state.
+4. Present additional plugin-related information and a 'Frequently Asked Questions' section at the bottom."
+
+***
+
+### Verify that the setup screen contains all necessary accounts to use the plugin feature.
+
+**Steps:**
+
+1. Click the 'Start Listing Product' button.
+2. Page should redirect to the 'Set up your accounts' screen. 
+
+**Expected Result:**
+
+1. All account options should appear on the screen.
+2. The WordPress.com card should appear with a 'Connect' button.
+3. Other account cards, such as Google and Google Merchant Center, should be in a disabled state.
+4. The 'Frequently Asked Questions' section should appear at the bottom."
+5. The 'Continue' button should be inactive. 
+
+<Details> 
+
+![Screenshot 2024-01-19 at 10 39 35 PM](https://github.com/ankitguptaindia/sample/assets/6384299/970c411a-395c-419d-a079-222213e7c734)
+
+</Details> 
+
+***
+
+### Verify that the connection with WordPress.com should be established without any errors.
+
+**Steps:**
+
+1. Go to the 'Setup Your Accounts' screen.
+2. Click on the 'Connect' button associated with WordPress.com.
+
+**Expected Result:**
+
+1. It should redirect the user to 'https://wordpress.com/jetpack/connect/authorize?......' screen.
+2. The screen should prompt the user to enter their email ID and password for WordPress.com.
+3. If the entered credentials are invalid, it should ask the user to enter correct credentials.
+4. After entering correct credentials and a successful login, the WordPress.com card should display 'Connected' in green text.
+5. The next account, 'Google', should become active with the 'Connect' button."
+
+<Details>
+
+![Screenshot 2024-01-19 at 11 15 11 PM](https://github.com/ankitguptaindia/sample/assets/6384299/226abdd1-d141-437d-9aa3-3cf520b87619)
+
+</Details> 
+
+***
+
+
+### Verify that the connection with Google is established without any errors and allows switching to new Google account.
+
+**Steps:**
+
+1. Navigate to the 'Setup Your Accounts' screen.
+2. Click on the 'Connect' button associated with Google.  
+
+**Expected Result:**
+
+1. The process should initiate the Google authentication.
+2. Prompt the user to enter their Google credentials.
+3. If the credentials are invalid, request the user to provide correct login information.
+4. It should show a screen to take additional access to the Google Account.
+5. After successful login, the Google card should display 'Connected'.
+6. Ensure no errors or issues during the connection process.
+7. Provide an option for 'Or, connect to a different Google account'.
+8. Clicking on 'Or, connect to a different Google account' should restart the connection process with Google.
+
+<Details>
+
+![Screenshot 2024-01-19 at 11 34 20 PM](https://github.com/ankitguptaindia/sample/assets/6384299/82604441-8d08-489e-91fe-3a182a5723ee)
+
+
+</Details>
+
+***
+
+### Verify that the connection with the Google Merchant Center account is successful.
+
+**Steps:**
+
+1. Navigate to the 'Setup Your Accounts' screen.
+2. Complete connection with WordPress.com and Google as explained in the previous steps.
+3. Locate the 'Google Merchant Center' setup card.
+4. Click on the 'Create Account' button (visible only when GMC account is not created yet).
+
+**Expected Result:**
+
+1. After clicking on 'Create Account,' a new pop-up should open, prompting the user to accept terms and conditions.
+2. Upon checking the T&C checkbox, the 'Create Account' button should become active.
+3. After successful account creation, the Google Merchant Center card should display as 'Connected'. 
+4. It should also provide an option to 'connect to a different Google Merchant Center account'. 
+5. If 'Google Merchant Center' account is already created, it should provide the option to select from an existing account. 
+
+<Details>
+
+![Screenshot 2024-01-20 at 12 02 15 AM](https://github.com/ankitguptaindia/sample/assets/6384299/c1805e46-ecd5-45ab-8af3-6379838b3dda)
+
+
+</Details>
+
+***
+
+
+
 
 
 
