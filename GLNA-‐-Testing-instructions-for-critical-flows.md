@@ -199,9 +199,25 @@ Following the activation of the 'Google Listings and Ads' plugin, specific tabs 
 
 ***
 
+### Validate that the 'Continue' button to reach the next step of the onboarding screen ('Configure Product Listings') is active only when all required accounts are connected.
 
+**Steps:**
 
+1. Complete the setup of WordPress.com, Google, and Google Merchant Center accounts as per the previous steps.
+2. Navigate to the 'Configure Product Listings' section.
 
+**Expected Result:**
+
+1. Confirm that the 'Continue' button is inactive as long as any of the required accounts (WordPress.com, Google, Google Merchant Center) are not connected.
+2. The 'Continue' button should become active only when all the required accounts are successfully connected.
+
+<details>
+
+![Screenshot 2024-01-20 at 12 12 24 AM](https://github.com/ankitguptaindia/sample/assets/6384299/2e52e0c6-617c-4672-a1b1-e7e05f42bd7f)
+
+</details>
+
+***
 
 
 
