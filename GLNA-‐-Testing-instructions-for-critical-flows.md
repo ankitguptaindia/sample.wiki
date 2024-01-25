@@ -4,7 +4,7 @@
 ### Please follow the below instructions to execute/run cases mentioned in the critical flow.
 ***
 
-### Marchant can activate the plugin without any error/trouble on the WP store
+### Merchant can activate the plugin without any error/trouble on the WP store
 
 **Objective**:
 Ensure seamless activation of the "Google Listing and Ads" plugin on the WP store without encountering any errors or issues.
@@ -37,7 +37,7 @@ Ensure seamless activation of the "Google Listing and Ads" plugin on the WP stor
 
 **Test Steps:**
 
-1. Follow the previous step of "Marchant can activate the plugin without any error/trouble on the WP store".  
+1. Follow the previous step of "Merchant can activate the plugin without any error/trouble on the WP store".  
 
 **Expected Result:**
 
