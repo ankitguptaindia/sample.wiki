@@ -235,7 +235,32 @@ Navigate to the 'Configure Product Listings' section and Click back to 'Set up y
 
 *** 
 
+### Verify the "Configure Product Listings" Screen Display on the 'Continue' Button Click
 
+**Test Steps:**
+
+1. Complete all required actions from step 1.
+2. Click on the 'Continue' button.
+3. Verify that a screen titled 'Configure Your Product Listings' appears. 
+
+**Expected Results:**
+
+1. An image should be displayed illustrating how the product will appear on Google.
+2. The second step of the navigation tabs should be active.
+3. The third step should remain inactive and not clickable until fields of step 2 are completed.
+4. Ensure that input fields such as 'Audience', 'Shipping Rates', 'Shipping Times', and 'Tax Rate (required for U.S. only)' are visible on the screen.
+
+<Details>
+
+<summary>Screenshot</summary>
+
+![image](https://github.com/ankitguptaindia/sample/assets/6384299/c935154c-cba5-4b00-9ba9-d1aedb36668a)
+
+
+</Details>
+
+
+***
 
 
 
