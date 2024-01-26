@@ -262,6 +262,43 @@ Navigate to the 'Configure Product Listings' section and Click back to 'Set up y
 
 ***
 
+Verify Product Listing > Audience > Language Matches Store Language
 
+**Test Steps:**
+
+1. Navigate to Product Listing > Audience > Language > Default language.
+
+**Expected Result:**
+
+1. The language displayed should match the store language.
+2. The language radio button should be automatically selected. 
+
+<Details>
+
+<summary>Screenshot</summary>
+
+![Screenshot 2024-01-26 at 5 47 28 PM](https://github.com/ankitguptaindia/sample/assets/6384299/a5f41968-7dd4-4628-9b9c-a5d1f0d67cdc)
+
+
+</Details>
+
+***
+
+
+### Verification of Location Setting for Audience Options
+
+**Test Steps:**
+
+1. Navigate to the location setting for the Audience.
+
+**Expected Results:**
+
+1. Two options with radio buttons should appear:
+ a) 'Selected countries only'
+ b) 'All countries'
+2. When selecting 'Selected countries only', a select box should open to allow the selection of specific countries.
+3. When selecting 'All countries', no select box should appear, indicating that all countries have been selected automatically.
+
+***
 
 
