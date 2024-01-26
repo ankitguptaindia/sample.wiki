@@ -10,7 +10,7 @@ Merchant | Setup and Onboarding | Verify that the connection with Google is esta
 Merchant | Setup and Onboarding | Verify that the connection with the Google Merchant Center account is successful. | [Refer](https://github.com/ankitguptaindia/sample/wiki/GLNA-%E2%80%90-Testing-instructions-for-critical-flows#verify-that-the-connection-with-the-google-merchant-center-account-is-successful) | ✅  
 Merchant | Setup and Onboarding | Validate that the 'Continue' button to reach the next step of the onboarding screen ('Configure Product Listings') is active only when all required accounts are connected. | [Refer](https://github.com/ankitguptaindia/sample/wiki/GLNA-%E2%80%90-Testing-instructions-for-critical-flows#validate-that-the-continue-button-to-reach-the-next-step-of-the-onboarding-screen-configure-product-listings-is-active-only-when-all-required-accounts-are-connected) | ✅ 
 Merchant | Setup and Onboarding | Verify the ability to navigate back to the previous step.  | [Refer](https://github.com/ankitguptaindia/sample/wiki/GLNA-%E2%80%90-Testing-instructions-for-critical-flows#test-case---verify-the-ability-to-navigate-back-to-the-previous-step) | ✅  
-Merchant | Setup and Onboarding | Verify the ability to navigate back to the previous step.  | [Refer]() | ✅  
-Merchant | Setup and Onboarding | Verify the ability to navigate back to the previous step.  | [Refer]() | ✅  
-Merchant | Setup and Onboarding | Verify the ability to navigate back to the previous step.  | [Refer]() | ✅  
-Merchant | Setup and Onboarding | Verify the ability to navigate back to the previous step.  | [Refer]() | ✅  
+Merchant | Setup and Onboarding | Verify the "Configure Product Listings" Screen Display on the 'Continue' Button Click.  | [Refer](https://github.com/ankitguptaindia/sample/wiki/GLNA-%E2%80%90-Testing-instructions-for-critical-flows#verify-the-configure-product-listings-screen-display-on-the-continue-button-click) | ✅  
+Merchant | Setup and Onboarding | Verify Product Listing > Audience > Language Matches Store Language  | [Refer](https://github.com/ankitguptaindia/sample/wiki/GLNA-%E2%80%90-Testing-instructions-for-critical-flows#verify-product-listing--audience--language-matches-store-language) | ✅  
+Merchant | Setup and Onboarding | Verification of Location Setting for Audience Options  | [Refer]() | --  
+ 
