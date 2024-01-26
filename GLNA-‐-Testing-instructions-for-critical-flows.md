@@ -137,6 +137,8 @@ Following the activation of the 'Google Listings and Ads' plugin, specific tabs 
 4. After entering correct credentials and a successful login, the WordPress.com card should display 'Connected' in green text.
 5. The next account, 'Google', should become active with the 'Connect' button."
 
+_**Note that if you are using a locally hosted WordPress site for testing/development, you can utilize [ngrok](https://ngrok.com/) to make the site publicly accessible for connection with WordPress.com.**_
+
 <Details>
 
 ![Screenshot 2024-01-19 at 11 15 11 PM](https://github.com/ankitguptaindia/sample/assets/6384299/226abdd1-d141-437d-9aa3-3cf520b87619)
