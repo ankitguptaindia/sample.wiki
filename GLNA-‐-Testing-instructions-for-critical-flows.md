@@ -262,7 +262,7 @@ Navigate to the 'Configure Product Listings' section and Click back to 'Set up y
 
 ***
 
-Verify Product Listing > Audience > Language Matches Store Language
+### Verify Product Listing > Audience > Language Matches Store Language
 
 **Test Steps:**
 
