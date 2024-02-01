@@ -302,3 +302,50 @@ Navigate to the 'Configure Product Listings' section and Click back to 'Set up y
 ***
 
 
+### Verify Tax rate (required for U.S. only) card should only be displayed when the US is selected in the Location field.
+
+**Test Steps:**
+
+1. Navigate to the location setting for the Audience.
+2. Select the option 'Selected countries only'.
+3. Select the United States (US) from the list.
+
+**Expected Result:**
+
+The Tax rate (required for U.S. only) card should be visible at the bottom.
+
+<Details>
+
+<summary>Screenshot</summary>
+
+![image](https://github.com/ankitguptaindia/sample/assets/6384299/5b900c72-e7bb-44d5-a7ca-08a8d84e73c3)
+
+
+</Details>
+
+***
+
+### Verify Tax rate (required for U.S. only) should not be displayed when the US is not selected in the list.
+
+**Test Steps:**
+
+1. Navigate to the location setting for the Audience.
+2. Select the option 'Selected countries only'.
+3. If the US is already selected, remove it from the list by clicking the 'x' icon.
+4. Verify that the US is not included in the selected countries list.
+
+<Details>
+
+<summary>Screenshot</summary>
+
+![image](https://github.com/ankitguptaindia/sample/assets/6384299/506d5422-f466-4aed-88ef-20da2608a5f8)
+
+
+
+</Details>
+
+**Expected Result:**
+
+The Tax rate (required for U.S. only) card should not be visible at the bottom.
+
+***
