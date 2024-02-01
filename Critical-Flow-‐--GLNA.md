@@ -12,5 +12,5 @@ Merchant | Setup and Onboarding | Validate that the 'Continue' button to reach t
 Merchant | Setup and Onboarding | Verify the ability to navigate back to the previous step.  | [Refer](https://github.com/ankitguptaindia/sample/wiki/GLNA-%E2%80%90-Testing-instructions-for-critical-flows#test-case---verify-the-ability-to-navigate-back-to-the-previous-step) | ✅  
 Merchant | Setup and Onboarding | Verify the "Configure Product Listings" Screen Display on the 'Continue' Button Click.  | [Refer](https://github.com/ankitguptaindia/sample/wiki/GLNA-%E2%80%90-Testing-instructions-for-critical-flows#verify-the-configure-product-listings-screen-display-on-the-continue-button-click) | ✅  
 Merchant | Setup and Onboarding | Verify Product Listing > Audience > Language Matches Store Language  | [Refer](https://github.com/ankitguptaindia/sample/wiki/GLNA-%E2%80%90-Testing-instructions-for-critical-flows#verify-product-listing--audience--language-matches-store-language) | ✅  
-Merchant | Setup and Onboarding | Verification of Location Setting for Audience Options  | [Refer]() | --  
+Merchant | Setup and Onboarding | Verification of Location Setting for Audience Options  | [Refer](https://github.com/ankitguptaindia/sample/wiki/GLNA-%E2%80%90-Testing-instructions-for-critical-flows#verification-of-location-setting-for-audience-options) | --  
  
