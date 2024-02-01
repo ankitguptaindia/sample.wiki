@@ -1,4 +1,4 @@
-User Type | Flow Area | Flow Name | Testing instructions | Has E2E Test? 
+User Type | Flow Area | Flow Name | Testing Instructions | Has E2E Test? 
 -- | -- | -- | -- | -- 
 Merchant | Installation | Merchant can activate the plugin without any error/trouble on the WP store | [Refer](https://github.com/ankitguptaindia/sample/wiki/GLNA-%E2%80%90-Testing-instructions-for-critical-flows#merchant-can-activate-the-plugin-without-any-errortrouble-on-the-wp-store) | --   
 Merchant | Configuration | Verify that the plugin appropriately checks the active status of WooCommerce during activation.  | [Refer](https://github.com/ankitguptaindia/sample/wiki/GLNA-%E2%80%90-Testing-instructions-for-critical-flows#verify-that-the-plugin-appropriately-checks-the-active-status-of-woocommerce-during-activation) |--   
