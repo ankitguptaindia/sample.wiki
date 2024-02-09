@@ -389,5 +389,20 @@ The Tax rate (required for U.S. only) card should not be visible at the bottom.
 
 ***
 
+### Verify "My Shipping Settings are Complex" Option works as expected. 
+
+**Test Steps:**
+
+1. Navigate to the Shipping Rates setting on the 'Configure Your Product Listings' screen of the onboarding interface.
+2. Select the option from the card 'My shipping settings are complex. I will enter my shipping rates and times manually in Google Merchant Center.'
+
+**Expected Result:**
+
+- Verify that the helper text 'I understand that if I don’t set this up manually in [Google Merchant Center](https://www.google.com/retail/solutions/merchant-center/), my products will be disapproved by Google.' is visible.
+- Ensure that the "Continue" button is enabled.
+- After clicking on the "Continue" button, confirm that it redirects to the 'Confirm store requirements' screen.
+
+***
+
 
 
