@@ -1,8 +1,6 @@
 ### Verification of the Option to Enable Enhanced Conversions on the Onboarding Screen When Merchant Has Already Accepted Terms of Service
 
-**Objective:**
-
-To verify the functionality of the option to enable Enhanced Conversions on the onboarding screen when the merchant has already accepted the Terms of Service.
+**Objective:** To verify the functionality of the option to enable Enhanced Conversions on the onboarding screen when the merchant has already accepted the Terms of Service.
 
 **Steps:**
 
@@ -31,9 +29,7 @@ https://github.com/ankitguptaindia/sample/assets/6384299/0d84c8b8-ff81-4049-87be
 
 ### Verification of Enhanced Conversion Status in GL&A Setting After Enabling from the Onboarding Screen. 
 
-**Objective:**
-
-To verify if the Enhanced Conversion setting is enabled after enabling it from the onboarding screen.
+**Objective:** To verify if the Enhanced Conversion setting is enabled after enabling it from the onboarding screen.
 
 **Steps:**
 
@@ -92,8 +88,7 @@ https://github.com/ankitguptaindia/sample/assets/6384299/64eed838-3011-432d-bd13
 
 ###  Verification of Enhanced Conversion Status in Global Site Tag (When Setting is Disabled)
 
-**Objective:**
-To verify that the Enhanced Conversion Tracking Config is not reflected in the Global Site Tag (gtag.js) and user data is not avaivle on the order received source page when the setting is disabled.
+**Objective:** To verify that the Enhanced Conversion Tracking Config is not reflected in the Global Site Tag (gtag.js) and user data is not avaivle on the order received source page when the setting is disabled.
 
 **Steps:**
 
