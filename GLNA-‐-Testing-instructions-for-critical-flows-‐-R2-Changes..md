@@ -17,6 +17,15 @@ To verify the functionality of the option to enable Enhanced Conversions on the 
 4. After clicking on the 'Next' button, the next page should open with the message "Optimize your conversion tracking with Enhanced Conversions" and body text.
 5. Buttons such as 'Confirm', 'Close', and 'Back' should be visible.
 6. After clicking on the 'Confirm' button, a 'Status Successfully Set' message should appear. 
+
+<Details>
+<summary>Demo Video</summary>
+
+
+https://github.com/ankitguptaindia/sample/assets/6384299/0d84c8b8-ff81-4049-87be-856cf251d045
+
+</Details
+
  
 ----
 
@@ -35,6 +44,13 @@ To verify if the Enhanced Conversion setting is enabled after enabling it from t
 **Expected Result:**
 
 The Enhanced Conversion Tracking setting should display a button with the status 'Disable'.
+
+<Details>
+<summary>Demo Video</summary>
+
+https://github.com/ankitguptaindia/sample/assets/6384299/aaa637e0-d228-4f67-8160-e9358fb816e1
+
+</Details>
 
 ***
 
@@ -64,6 +80,41 @@ The Enhanced Conversion Tracking setting should display a button with the status
 |  | ![Screenshot 2024-03-12 at 8 10 45 PM](https://github.com/woocommerce/google-listings-and-ads/assets/6384299/2fba00dc-2607-45c4-a160-c0761caf8024) | 
 
 </Details>
+
+<Details>
+<summary>Demo Video</summary>
+
+https://github.com/ankitguptaindia/sample/assets/6384299/64eed838-3011-432d-bd13-6982fbd20509
+
+</Details>
+
+***
+
+###  Verification of Enhanced Conversion Status in Global Site Tag (When Setting is Disabled)
+
+**Objective:**
+To verify that the Enhanced Conversion Tracking Config is not reflected in the Global Site Tag (gtag.js) and user data is not avaivle on the order received source page when the setting is disabled.
+
+**Steps:**
+
+1. Ensure that the Enhanced Conversion setting is disabled from WP Dashboard > Marketing > Google Listing & Ads > Settings.
+2. Add a product to the cart and proceed to complete the checkout process.
+3. Verify that the order is successfully placed and the thank you page is displayed to the customer.
+4. View the source code of the thank you page. 
+
+**Expected Result:**
+
+1. The configuration 'allow_enhanced_conversions:true' should not be present in the Global Site Tag (gtag.js) within the source code of the thank you page.
+2. User data should not be present on the thank you page. 
+
+
+<Details>
+<summary>Demo Video</summary>
+
+https://github.com/ankitguptaindia/sample/assets/6384299/5d53cc7b-1a0d-4f21-8cb6-91039188c568
+
+</Details>
+
 
 ***
 
