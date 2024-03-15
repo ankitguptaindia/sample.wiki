@@ -104,6 +104,7 @@ https://github.com/ankitguptaindia/sample/assets/6384299/64eed838-3011-432d-bd13
 
 
 <Details>
+
 <summary>Demo Video</summary>
 
 https://github.com/ankitguptaindia/sample/assets/6384299/5d53cc7b-1a0d-4f21-8cb6-91039188c568
@@ -113,3 +114,7 @@ https://github.com/ankitguptaindia/sample/assets/6384299/5d53cc7b-1a0d-4f21-8cb6
 
 ***
 
+### Verification of the Option to Enable Enhanced Conversions on the Onboarding Screen When Merchant Has Not Already Accepted Terms of Service.
+
+WIP- 
+ 
