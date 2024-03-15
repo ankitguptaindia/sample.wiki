@@ -38,22 +38,32 @@ The Enhanced Conversion Tracking setting should display a button with the status
 
 ***
 
-Verification of Enhancment Conversation Status in global site tag.
+### Verification of Enhanced Conversion Status in Global Site Tag
 
-If Enhanced Conversion Tracking is enabled from setting, verify 'allow_enhanced_conversions:true' config appear in Global site tag and user data appear on order received page. 
+**Objective:** To ensure that the Enhanced Conversion Tracking status is correctly reflected in the Global Site Tag and that user data is appropriately encrypted on the order received page.
 
-Steps - 
+**Steps:** 
 
-1. Enable Enhancment Conversation setting from WP Dashboard > Marketing > Google Listing & Ads > Settings if not enabled. 
-2. Add a product to cart and complete the checkout.
-3. Verify that order is place successfully and thank you page appear for customer. 
-4. View source of the thank you page.
+1. If the Enhanced Conversion setting is not already enabled, navigate to WP Dashboard > Marketing > Google Listing & Ads > Settings and enable it.
+2. Add a product to the cart and proceed to complete the checkout process.
+3. Verify that the order is successfully placed and the thank you page is displayed to the customer.
+4. View the source code of the thank you page. 
 
-Expected Result:
+**Expected Result:**
 
-1. Find the config 'allow_enhanced_conversions:true' should be available 
-2. 
+1. The configuration 'allow_enhanced_conversions:true' should be present in the Global Site Tag within the source code of the thank you page.
+2. User data should be present in encrypted form on the thank you page. As shown in the screenshot. 
 
+<Details>
 
+<summary>Screenshot</summary>
 
+| Enhanced Conversion Tracking Status | Source Code of Thank you page |
+|--------|--------|
+| ![Screenshot 2024-03-12 at 8 07 16 PM](https://github.com/woocommerce/google-listings-and-ads/assets/6384299/32e76e89-053c-4f2b-b080-846f401def3c) | ![Screenshot 2024-03-12 at 8 08 38 PM](https://github.com/woocommerce/google-listings-and-ads/assets/6384299/db9916f8-6aaa-4e09-b230-7625b4fefc0b) |
+|  | ![Screenshot 2024-03-12 at 8 10 45 PM](https://github.com/woocommerce/google-listings-and-ads/assets/6384299/2fba00dc-2607-45c4-a160-c0761caf8024) | 
+
+</Details>
+
+***
 
