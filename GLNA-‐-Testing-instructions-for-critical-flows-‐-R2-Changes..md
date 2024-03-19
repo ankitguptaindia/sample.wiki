@@ -114,7 +114,37 @@ https://github.com/ankitguptaindia/sample/assets/6384299/5d53cc7b-1a0d-4f21-8cb6
 
 ***
 
-### Verification of the Option to Enable Enhanced Conversions on the Onboarding Screen When Merchant Has Not Already Accepted Terms of Service.
+### Verification of the Option to Enable Enhanced Conversions on the Onboarding Screen When the Merchant Has NOT already Accepted Terms of Service or using a new Google Ads account.
 
-WIP- 
+**Objective**: To verify the functionality of the option to enable Enhanced Conversions on the onboarding screen when using a new Google Ads account.
+
+**Steps:**
+
+1. Complete the onboarding steps from 1 to 3.
+2. Fill out all required details on step 4 and click on 'create a paid campaign'.
+
+**Expected Results:**
+
+1. A pop-up modal should appear with the message "You’ve successfully set up Google Listings & Ads!"
+2. Pagination icons should be visible with two pages.
+3. The 'Next' button should appear in the bottom right corner of the pop-up modal.
+4. After clicking on the 'Next' button, the next page should open with the message "Optimize your conversion tracking with Enhanced Conversions" and body text.
+5. A "Sign terms of service on Google Ads" button should be visible.
+6. User can click on "Sign terms of service on Google Ads".
+7. Another buttons "Back" and "Close" should appear.
+8. Clicking on "Sign terms of service on Google Ads" button should open a new tab in Google Ads with Goals > Setting screen.
+9. The Customer Data Terms section should be visible.
+10. The user should be able to read the terms of customer data, and a checkbox should appear.
+11. The user should be able to save after checking the checkbox.
+12. After accepting the ToS condition, the modal should have a 'Confirm' button.
+13. After clicking on the button, a 'Status successfully set' message should appear.
+
+
+<Details>
+
+<summary>Demo Video</summary>
+
+https://github.com/ankitguptaindia/sample/assets/6384299/bcea9c39-abff-4f30-9cdd-74b9fff4f76d
+
+</Details>
  
