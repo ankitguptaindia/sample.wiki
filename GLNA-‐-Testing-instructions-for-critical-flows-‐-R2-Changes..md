@@ -148,3 +148,22 @@ https://github.com/ankitguptaindia/sample/assets/6384299/bcea9c39-abff-4f30-9cdd
 
 </Details>
  
+***
+
+### Verification of Enhanced Conversion Status in GL&A Setting when merchant created/used a new Google Ads account
+
+**Objective:** To verify if the Enhanced Conversion setting is enabled after enabling it from the onboarding screen when the merchant created/used a new Google Ads account.
+
+**Steps:**
+
+1. Follow the previous Test Case to enable Enhanced Conversion from the onboarding screen.
+2. Navigate to WP Dashboard > Marketing > Google Listing & Ads > Settings.
+3. Scroll down the page and locate the option 'Enhanced Conversion Tracking'.
+
+**Expected Result:**
+
+The Enhanced Conversion Tracking setting should be enabled in the toggle.
+
+***
+
+
