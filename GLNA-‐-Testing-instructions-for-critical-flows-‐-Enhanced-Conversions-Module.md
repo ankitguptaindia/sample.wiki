@@ -140,7 +140,6 @@ https://github.com/ankitguptaindia/sample/assets/6384299/5d53cc7b-1a0d-4f21-8cb6
 11. After accepting the term by clicking the 'Agree' button, an option to select 'Google Tag' should appear. 
 12. Select 'Google Tag' from the drop-down, click 'Save' and navigate back to the plugin setting onboarding screen. 
 13. A message "We’ve successfully set up Enhanced Conversions for your store!"  should appear. 
-14. Under GL&A setting page, 'Enhanced Conversion Tracking' option should appear as enabled. 
 
 <Details>
 
