@@ -5,27 +5,28 @@
 **Steps:**
 
 1. Complete the onboarding steps from 1 to 3.
-2. Fill out all required details on step 4 and click on 'create a paid campaign'. 
+2. Fill out all required details on step 4 and click on 'Create a paid ad campaign'. 
+3. Add audience and budget details and click 'Complete setup'. 
 
 **Expected Results:**
 
 1. A pop-up modal should appear with the message "You’ve successfully set up Google Listings & Ads!"
 2. Pagination icons should be visible with two pages.
 3. The 'Next' button should appear in the bottom right corner of the pop-up modal.
-4. After clicking on the 'Next' button, the next page should open with the message "Optimize your conversion tracking with Enhanced Conversions" and body text.
-5. Buttons such as 'Confirm', 'Close', and 'Back' should be visible.
-6. After clicking on the 'Confirm' button, a 'Status Successfully Set' message should appear. 
+4. After clicking on the 'Next' button, the next page should open with the message "Your Enhanced Conversions are almost ready" and body text.
+5. Buttons such as 'Confirm' and 'Back' should be visible.
+6. After clicking on the 'Confirm' button, a 'We’ve successfully set up Enhanced Conversions for your store!' message should appear. 
 
 <Details>
 <summary>Demo Video</summary>
 
-
-https://github.com/ankitguptaindia/sample/assets/6384299/0d84c8b8-ff81-4049-87be-856cf251d045
+https://github.com/ankitguptaindia/sample/assets/6384299/3e51e3d7-e37a-4964-84de-79634d8b5031
 
 </Details
 
  
-----
+***
+
 
 ### Verification of Enhanced Conversion Status in GL&A Setting After Enabling from the Onboarding Screen. 
 
@@ -44,7 +45,9 @@ The Enhanced Conversion Tracking setting should display a button with the status
 <Details>
 <summary>Demo Video</summary>
 
-https://github.com/ankitguptaindia/sample/assets/6384299/aaa637e0-d228-4f67-8160-e9358fb816e1
+
+https://github.com/ankitguptaindia/sample/assets/6384299/cb30e920-b2cf-4f9a-a247-2246aaee3074
+
 
 </Details>
 
@@ -63,7 +66,7 @@ https://github.com/ankitguptaindia/sample/assets/6384299/aaa637e0-d228-4f67-8160
 
 **Expected Result:**
 
-1. The configuration 'allow_enhanced_conversions:true' should be present in the Global Site Tag within the source code of the thank you page.
+1. The configuration '"allow_enhanced_conversions":true}' should be present in the Global Site Tag within the source code of the thank you page.
 2. User data should be present in encrypted form on the thank you page. As shown in the screenshot. 
 
 <Details>
@@ -72,8 +75,7 @@ https://github.com/ankitguptaindia/sample/assets/6384299/aaa637e0-d228-4f67-8160
 
 | Enhanced Conversion Tracking Status | Source Code of Thank you page |
 |--------|--------|
-| ![Screenshot 2024-03-12 at 8 07 16 PM](https://github.com/woocommerce/google-listings-and-ads/assets/6384299/32e76e89-053c-4f2b-b080-846f401def3c) | ![Screenshot 2024-03-12 at 8 08 38 PM](https://github.com/woocommerce/google-listings-and-ads/assets/6384299/db9916f8-6aaa-4e09-b230-7625b4fefc0b) |
-|  | ![Screenshot 2024-03-12 at 8 10 45 PM](https://github.com/woocommerce/google-listings-and-ads/assets/6384299/2fba00dc-2607-45c4-a160-c0761caf8024) | 
+|![Screenshot 2024-04-20 at 5 39 35 PM](https://github.com/ankitguptaindia/sample/assets/6384299/34c16aaa-266b-4e53-8cfd-c0a0fe41560f)| ![Screenshot 2024-03-12 at 8 10 45 PM](https://github.com/woocommerce/google-listings-and-ads/assets/6384299/2fba00dc-2607-45c4-a160-c0761caf8024) | 
 
 </Details>
 
@@ -88,7 +90,7 @@ https://github.com/ankitguptaindia/sample/assets/6384299/64eed838-3011-432d-bd13
 
 ###  Verification of Enhanced Conversion Status in Global Site Tag (When Setting is Disabled)
 
-**Objective:** To verify that the Enhanced Conversion Tracking Config is not reflected in the Global Site Tag (gtag.js) and user data is not avaivle on the order received source page when the setting is disabled.
+**Objective:** To verify that the Enhanced Conversion Tracking Config is not reflected in the Global Site Tag (gtag.js) and user data is not available on the order received source page when the setting is disabled.
 
 **Steps:**
 
@@ -99,8 +101,8 @@ https://github.com/ankitguptaindia/sample/assets/6384299/64eed838-3011-432d-bd13
 
 **Expected Result:**
 
-1. The configuration 'allow_enhanced_conversions:true' should not be present in the Global Site Tag (gtag.js) within the source code of the thank you page.
-2. User data should not be present on the thank you page. 
+The configuration 'allow_enhanced_conversions:true' should not be present in the Global Site Tag (gtag.js) within the source code of the thank you page.
+
 
 
 <Details>
@@ -121,30 +123,33 @@ https://github.com/ankitguptaindia/sample/assets/6384299/5d53cc7b-1a0d-4f21-8cb6
 **Steps:**
 
 1. Complete the onboarding steps from 1 to 3.
-2. Fill out all required details on step 4 and click on 'create a paid campaign'.
+2. Fill out all required details on step 4 and click on 'Complete setup'.
 
 **Expected Results:**
 
 1. A pop-up modal should appear with the message "You’ve successfully set up Google Listings & Ads!"
 2. Pagination icons should be visible with two pages.
 3. The 'Next' button should appear in the bottom right corner of the pop-up modal.
-4. After clicking on the 'Next' button, the next page should open with the message "Optimize your conversion tracking with Enhanced Conversions" and body text.
-5. A "Sign terms of service on Google Ads" button should be visible.
+4. After clicking on the 'Next' button, the next page should open with the message "Optimize your conversion tracking with Enhanced Conversions" and instructions to enable it.
+5. A "Enable Enhanced Conversions" button should be visible.
 6. User can click on "Sign terms of service on Google Ads".
-7. Another buttons "Back" and "Close" should appear.
-8. Clicking on "Sign terms of service on Google Ads" button should open a new tab in Google Ads with Goals > Setting screen.
-9. The Customer Data Terms section should be visible.
-10. The user should be able to read the terms of customer data, and a checkbox should appear.
-11. The user should be able to save after checking the checkbox.
-12. After accepting the ToS condition, the modal should have a 'Confirm' button.
-13. After clicking on the button, a 'Status successfully set' message should appear.
-
+7. Another button "Back" to reach back to previous screen should appear.
+8. Clicking on the "Enable Enhanced Conversions" button should open a new tab in Google Ads with Goals > Setting screen.
+9. An Enhanced conversions screen with a checkbox to enable enhanced conversions should appear.
+10. After selecting the checkbox "Turn on enhanced conversions" option 'Review and agree to customer data terms to continue' popup should appear with the options 'Agree' and 'Cancel'. 
+11. After accepting the term by clicking the 'Agree' button, an option to select 'Google Tag' should appear. 
+12. Select 'Google Tag' from the drop-down, click 'Save' and navigate back to the plugin setting onboarding screen. 
+13. A message "We’ve successfully set up Enhanced Conversions for your store!"  should appear. 
+14. Under GL&A setting page, 'Enhanced Conversion Tracking' option should appear as enabled. 
 
 <Details>
 
 <summary>Demo Video</summary>
 
-https://github.com/ankitguptaindia/sample/assets/6384299/bcea9c39-abff-4f30-9cdd-74b9fff4f76d
+
+https://github.com/ankitguptaindia/sample/assets/6384299/8966e35a-6340-4740-a42e-eb4072de84a4
+
+
 
 </Details>
  
