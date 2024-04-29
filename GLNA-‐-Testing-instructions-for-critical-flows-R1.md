@@ -4,6 +4,9 @@
 ### Please follow the below instructions to execute/run cases mentioned in the critical flow.
 ***
 
+
+### Plugin Installation & Configuration
+
 ### Merchant can activate the plugin without any error/trouble on the WP store
 
 **Objective**:
@@ -18,7 +21,7 @@ Ensure seamless activation of the "Google Listing and Ads" plugin on the WP stor
 
 **If utilizing a development version of the plugin for testing purposes:**
 
-1. Download the plugin zip file from GitHub.
+1. Download the plugin zip file from GitHub/clone the plugin and create a build.
 2. Go to WP Dashboard > Plugins > Add New Plugin > Upload Plugins.
 3. Upload the plugin zip in the Plugin Uploader screen.
 4. Activate the plugin.
@@ -76,6 +79,8 @@ Following the activation of the 'Google Listings and Ads' plugin, specific tabs 
 
 ***
 
+### Setup and Onboarding
+
 ### Verify the plugin-related information and the setup initiation option on the onboarding screen
 
 **Objective:** On the onboarding screen, feature an introductory video with a play/pause icon and an active 'Start Listing Product' button.
@@ -110,13 +115,14 @@ Following the activation of the 'Google Listings and Ads' plugin, specific tabs 
 
 1. All account options should appear on the screen.
 2. The WordPress.com card should appear with a 'Connect' button.
-3. Other account cards, such as Google and Google Merchant Center, should be in a disabled state.
+3. Other account cards, such as Google, Google Ads and Google Merchant Center, should be in a disabled state.
 4. The 'Frequently Asked Questions' section should appear at the bottom."
 5. The 'Continue' button should be inactive. 
 
 <Details> 
 
-![Screenshot 2024-01-19 at 10 39 35 PM](https://github.com/ankitguptaindia/sample/assets/6384299/970c411a-395c-419d-a079-222213e7c734)
+![image](https://github.com/ankitguptaindia/sample/assets/6384299/03d04cac-2c47-4e75-b334-9b4a701b5197)
+
 
 </Details> 
 
@@ -175,7 +181,49 @@ _**Note that if you are using a locally hosted WordPress site for testing/develo
 
 ***
 
-### Verify that the connection with the Google Merchant Center account is successful.
+### Verify Google Ads Card Enabled After Successful Google Account Connection
+
+**Steps:**
+
+Connect the Google Account as described in the previous step.
+
+
+**Expected Result:**
+The Google Ads card should be enabled and an option to create an account should be provided.
+
+
+<Details>
+
+![image](https://github.com/ankitguptaindia/sample/assets/6384299/096a9917-7552-4e3b-b968-a0896cfe9806)
+
+</Details>
+
+***
+
+### Verify that the Merchant Can Create Google Ads Account from Google Ads Card
+
+**Steps:**
+
+1. Click on the "Create account" button on the Google Ads card.
+2. A pop-up should appear for reading and accepting terms. Click on the checkbox labeled 'I have read and accept these terms'.
+3. Click on 'Create account'.
+4. Log in to your respective email account and accept the invitation.
+
+**Expected Result:**
+
+1. After successful creation of the Google Ads account, the Ads account should be created and appear as 'Connected'.
+2. A message should appear stating 'Conversion measurement has been set up. You can create a campaign later.' 
+
+<Details>
+
+![image](https://github.com/ankitguptaindia/sample/assets/6384299/ffa0b4cc-11cd-4d25-9b70-40fb3bc146d9)
+
+
+</Details>
+
+==================
+
+# Verify that the connection with the Google Merchant Center account is successful.
 
 **Steps:**
 
