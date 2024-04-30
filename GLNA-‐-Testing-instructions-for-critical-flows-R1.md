@@ -289,6 +289,7 @@ The Google Ads card should be enabled and an option to create an account should 
 
 <Details>
 
+![image](https://github.com/ankitguptaindia/sample/assets/6384299/338f2095-16bf-4edb-b324-6510712ecdfe)
 
 
 
@@ -302,17 +303,18 @@ AAA
 
 **Steps:**
 
-1. Complete the setup of WordPress.com, Google, and Google Merchant Center accounts as per the previous steps.
+1. Complete the setup of WordPress.com, Google,Google Ads and Google Merchant Center accounts as per the previous steps.
 2. Navigate to the 'Configure Product Listings' section.
 
 **Expected Result:**
 
-1. Confirm that the 'Continue' button is inactive as long as any of the required accounts (WordPress.com, Google, Google Merchant Center) are not connected.
+1. Confirm that the 'Continue' button is inactive as long as any of the required accounts (WordPress.com, Google, Google Ads, Google Merchant Center) are not connected.
 2. The 'Continue' button should become active only when all the required accounts are successfully connected.
 
 <details>
 
-![Screenshot 2024-01-20 at 12 12 24 AM](https://github.com/ankitguptaindia/sample/assets/6384299/2e52e0c6-617c-4672-a1b1-e7e05f42bd7f)
+![image](https://github.com/ankitguptaindia/sample/assets/6384299/295d0ee0-861d-4c4f-84ad-ac9ac6afbcb5)
+
 
 </details>
 
