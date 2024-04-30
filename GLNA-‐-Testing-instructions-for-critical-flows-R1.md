@@ -55,7 +55,7 @@ Following the activation of the 'Google Listings and Ads' plugin, specific tabs 
 
 ***
 
-### Setup and Onboarding
+## Onboarding and Set up your accounts
 
 ### Verify the plugin-related information and the setup initiation option on the onboarding screen
 
@@ -79,6 +79,8 @@ Following the activation of the 'Google Listings and Ads' plugin, specific tabs 
 4. Present additional plugin-related information and a 'Frequently Asked Questions' section at the bottom."
 
 ***
+
+## Set up your accounts
 
 ### Verify that the setup screen contains all necessary accounts to use the plugin feature.
 
@@ -157,7 +159,7 @@ _**Note that if you are using a locally hosted WordPress site for testing/develo
 
 ***
 
-### Verify Google Ads Card Enabled After Successful Google Account Connection
+### Verify Google Ads Card enabled after successful Google account connection
 
 **Steps:**
 
@@ -176,7 +178,7 @@ The Google Ads card should be enabled and an option to create an account should 
 
 ***
 
-### Verify that the Merchant Can Create Google Ads Account from Google Ads Card
+### Verify that the Merchant can create Google Ads Account from a Google Ads Card
 
 **Steps:**
 
@@ -199,7 +201,7 @@ The Google Ads card should be enabled and an option to create an account should 
 
 *** 
 
-### Verify Merchant Can Connect with Different Google Ads Account if Already Connected with an Account.
+### Verify Merchant can connect with different Google Ads accounts if already connected with an account.
 
 **Steps:**
 
@@ -224,7 +226,7 @@ The Google Ads card should be enabled and an option to create an account should 
 
 ***
 
-### Verify Google Merchant Center Card Activation Without Connecting Google Ads Account. 
+### Verify Google Merchant center card activation without connecting Google Ads account. 
 
 **Steps:**
 
@@ -309,6 +311,8 @@ Navigate to the 'Configure Product Listings' section and Click back to 'Set up y
 3. Validate that all relevant information and configurations are retained when navigating back.
 
 *** 
+
+## Configure product listings
 
 ### Verify the "Configure Product Listings" Screen Display on the 'Continue' Button Click
 
@@ -476,6 +480,23 @@ The Tax rate (required for U.S. only) card should not be visible at the bottom.
 - Verify that the helper text 'I understand that if I don’t set this up manually in [Google Merchant Center](https://www.google.com/retail/solutions/merchant-center/), my products will be disapproved by Google.' is visible.
 - Ensure that the "Continue" button is enabled.
 - After clicking on the "Continue" button, confirm that it redirects to the 'Confirm store requirements' screen.
+
+***
+
+## Confirm store requirements
+
+### Verify that merchant can reach the next screen after only completing all required details on 'Confirm store requirements'
+
+**Steps:**
+
+1. Complete all details of 'Setup your account' section and 'Configure Store requirement' section.
+2. Fill all details in 'Verify contact information', and 'Pre-Launch Checklist'. 
+
+**Expected Results:**
+
+1. After completing all details like Phone number, Store Address, and Pre-Launch Checklist, 'Continue' button should be active.
+2. If details are not added in any field, the 'Continue' button should be inactive.
+
 
 ***
 
