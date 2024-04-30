@@ -55,7 +55,7 @@ Following the activation of the 'Google Listings and Ads' plugin, specific tabs 
 
 ***
 
-## Onboarding and Set up your accounts
+## Onboarding Section
 
 ### Verify the plugin-related information and the setup initiation option on the onboarding screen
 
@@ -80,7 +80,7 @@ Following the activation of the 'Google Listings and Ads' plugin, specific tabs 
 
 ***
 
-## Set up your accounts
+## Set up your accounts Section
 
 ### Verify that the setup screen contains all necessary accounts to use the plugin feature.
 
