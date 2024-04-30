@@ -221,16 +221,63 @@ The Google Ads card should be enabled and an option to create an account should 
 
 </Details>
 
-==================
+*** 
 
-# Verify that the connection with the Google Merchant Center account is successful.
+### Verify Merchant Can Connect with Different Google Ads Account if Already Connected with an Account.
+
+**Steps:**
+
+1. Merchant clicks on the option 'or, connect to a different Google Ads Account'.
+2. After clicking on this option, the already connected Ads account should be disconnected. 
+
+**Expected Result:**
+
+1. Merchant should be able to see the 'Select an existing account' option as a drop-down.
+2. All Google Ads accounts should appear as options in the drop-down.
+3. After selecting a Google Ads account, the 'Connect' button should become active.
+4. Click on the 'Connect' button.
+5. The Ads account should be connected, and the status should appear as 'Connected' with a green checkmark.
+6. A message stating 'Conversion measurement has been set up. You can create a campaign later.' should appear.
+
+<Details>
+
+![image](https://github.com/ankitguptaindia/sample/assets/6384299/379bbf92-ccdf-4c99-a7b6-ffdce338db8f)
+
+
+</Details>
+
+***
+
+### Verify Google Merchant Center Card Activation Without Connecting Google Ads Account. 
 
 **Steps:**
 
 1. Navigate to the 'Setup Your Accounts' screen.
-2. Complete connection with WordPress.com and Google as explained in the previous steps.
-3. Locate the 'Google Merchant Center' setup card.
-4. Click on the 'Create Account' button (visible only when GMC account is not created yet).
+2. Complete the connection with WordPress.com and Google, and skip the connection with the Google Ads account.
+3. Locate the 'Google Merchant Center' setup card. 
+
+**Expected Result:**
+
+1. The 'Google Merchant Center' setup card should be active without requiring a connection with the Google Ads account.
+2. The 'Continue' button should be disabled until the merchant connects the Google Ads account. 
+
+
+<Details>
+
+
+![Screenshot 2024-04-30 at 7 24 59 PM](https://github.com/ankitguptaindia/sample/assets/6384299/ab279939-3ac6-4b48-8700-6627aeefb1d9)
+
+
+</Details>
+
+
+
+### Verify that the connection with the Google Merchant Center account is successful.
+
+**Steps:**
+
+1. Locate the 'Google Merchant Center' setup card.
+2. Click on the 'Create Account' button (visible only when GMC account is not created yet).
 
 **Expected Result:**
 
@@ -242,10 +289,12 @@ The Google Ads card should be enabled and an option to create an account should 
 
 <Details>
 
-![Screenshot 2024-01-20 at 12 02 15 AM](https://github.com/ankitguptaindia/sample/assets/6384299/c1805e46-ecd5-45ab-8af3-6379838b3dda)
+
 
 
 </Details>
+
+AAA 
 
 ***
 
