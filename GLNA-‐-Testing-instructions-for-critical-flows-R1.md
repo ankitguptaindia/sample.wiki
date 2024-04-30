@@ -1,11 +1,8 @@
-
-
-***
 ### Please follow the below instructions to execute/run cases mentioned in the critical flow.
 ***
 
 
-### Plugin Installation & Configuration
+## Plugin Installation & Configuration
 
 ### Merchant can activate the plugin without any error/trouble on the WP store
 
@@ -33,27 +30,6 @@ Ensure seamless activation of the "Google Listing and Ads" plugin on the WP stor
 
 ***
 
-### Verify that the plugin appropriately checks the active status of WooCommerce during activation. 
-
-**Objective:** Verify that the plugin appropriately checks the active status of WooCommerce during activation, providing a notification if WooCommerce is not installed or active. Additionally, ensure that no fatal errors occur if WooCommerce is not activated.
-
-
-**Test Steps:**
-
-1. Follow the previous step of "Merchant can activate the plugin without any error/trouble on the WP store".  
-
-**Expected Result:**
-
-1. If WooCommerce is not installed or active, the plugin should display a notice in the admin area instructing the user to activate WooCommerce first.
-2. Importantly, no fatal errors should occur. 
-
-<Details> 
-
-![Screenshot 2024-01-18 at 9 30 57 PM](https://github.com/ankitguptaindia/sample/assets/6384299/0f4fbee9-2788-4d75-96fe-39ca585c5286)
-
-</Details> 
-
-***
 
 ### Check 'Google Listings and Ads' related tabs and settings should appear on the Dashboard. 
 
