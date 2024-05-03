@@ -527,7 +527,7 @@ Ability to Close Pop-up:
 
 ***
 
-### Verify that the merchant can skip creating paid ads during the onboarding process on step -4 of the onboarding screen.
+### Verify that the merchant can skip creating paid ads during the onboarding process in step -4. 
 
 
 **Steps:**
