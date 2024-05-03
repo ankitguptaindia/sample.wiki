@@ -52,3 +52,6 @@ User Type | Flow Area | Flow Name | Testing Instructions | Has E2E Test?
 -- | -- | -- | -- | --
 Merchant | Setup and Onboarding | Verify that the merchant can create a new campaign after completing the details on the 'Confirm store requirements' step.| [Refer](#) | --
 Merchant | Setup and Onboarding | Verify that the merchant can skip creating paid ads during the onboarding process on step -4 .| [Refer](#) | -- 
+
+
+Note: Currently, some 'Refer' links will redirect to a 404 or new page. We will update all links when moved to their respective repository.
