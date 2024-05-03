@@ -500,5 +500,56 @@ The Tax rate (required for U.S. only) card should not be visible at the bottom.
 
 ***
 
+## Create a campaign
 
+### Verify that the merchant can create a new campaign after completing the details on the 'Confirm store requirements' step.
+
+**Steps:**
+
+1. Complete all details on 'Confirm store requirements' screen
+2. Click on the 'Create New Campaign' button.
+3. Add details on 'Ads audience' and 'Set your budget' sections.
+4. Click on 'Complete setup' button. 
+
+**Expected Results:**
+
+1. After clicking on 'Complete setup' button, the message 'You’ve successfully set up Google Listings & Ads! 🎉' should appear in a pop-up screen. 
+2. Merchant should be able to close pop-up by clicking cross 'X' icon. 
+
+
+Confirmation Message:
+- Upon clicking the 'Complete Setup' button, a pop-up screen should appear.
+- The pop-up screen should display the message: "You’ve successfully set up Google Listings & Ads! 🎉"
+
+Ability to Close Pop-up:
+- The merchant should be able to close the pop-up screen.
+- Clicking on the 'X' icon should close the pop-up screen without any issues.
+
+***
+
+### Verify that the merchant can skip creating paid ads during the onboarding process on step -4 of the onboarding screen.Verification of Skipping Paid Ads Creation functionality. 
+
+
+**Steps:**
+
+1. Complete all details on the 'Confirm store requirements' screen. 
+2. Click on the 'Continue' button.
+
+
+**Expected Results:**
+
+1. Upon reaching step -4 of the onboarding process, a message should appear: "Create a campaign to advertise your products."
+2. An option labeled 'Skip this step for now' should be visible.
+3. After choosing to skip, a message should appear indicating successful setup.
+4. The message should read: "You’ve successfully set up Google Listings & Ads! 🎉"
+5. Additionally, a 'Next' button should be present for progression.
+6. Clicking on the 'Next' button should lead to another screen.
+7. On this screen, an option labeled 'Create paid campaign' should be available.
+8. This option allows the merchant to create paid campaigns at a later stage if desired.
+
+
+
+
+
+ 
 
