@@ -50,5 +50,5 @@ Merchant | Setup and Onboarding | Verify that merchant can reach the next screen
 
 User Type | Flow Area | Flow Name | Testing Instructions | Has E2E Test? 
 -- | -- | -- | -- | --
-Merchant | Setup and Onboarding | Verify that the merchant can create a new campaign after completing the details on the 'Confirm store requirements' step.| [Refer](https://github.com/ankitguptaindia/sample/wiki/GLNA-%E2%80%90-Testing-instructions-for-critical-flows-R1#verify-that-merchant-can-reach-the-next-screen-after-only-completing-all-required-details-on-confirm-store-requirements) | --
-Merchant | Setup and Onboarding | Verify that the merchant can skip creating paid ads during the onboarding process on step -4 of the onboarding screen.Verification of Skipping Paid Ads Creation functionality | [Refer](https://github.com/ankitguptaindia/sample/wiki/GLNA-%E2%80%90-Testing-instructions-for-critical-flows-R1#verify-that-merchant-can-reach-the-next-screen-after-only-completing-all-required-details-on-confirm-store-requirements) | -- 
+Merchant | Setup and Onboarding | Verify that the merchant can create a new campaign after completing the details on the 'Confirm store requirements' step.| [Refer](#) | --
+Merchant | Setup and Onboarding | Verify that the merchant can skip creating paid ads during the onboarding process on step -4 of the onboarding screen.Verification of Skipping Paid Ads Creation functionality | [Refer](#) | -- 
