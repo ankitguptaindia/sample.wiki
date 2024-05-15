@@ -46,9 +46,9 @@ Detailed information such as the name, description, etc., should appear on the s
 ***
 
 
-Verify that 'wp scrub users' command only scrub user data. 
+### Verify that 'wp scrub users' command only scrub user data. 
 
-Tets Step - 
+**Tests Step - **
 
 
 1. Open Users list in WordPress dashboard and notice the details about the users like username, names, and emails
@@ -56,7 +56,7 @@ Tets Step -
 3. Run the command 'wp scrub users'
 4. Wait to complete the command
 
-Expected Result-
+**Expected Result-**
 
 1. Check all users details changes to some random details. 
 2. Notice that, WP user roles counts should not be changed. 
