@@ -40,7 +40,6 @@ Detailed information such as the name, description, etc., should appear on the s
 
 ***
 
-Verify that site doesn't show any fatal or error after activation and
 
 
 
@@ -82,4 +81,55 @@ Expected Result-
 
 
 ***
+
+### Verify that the 'wp scrub comments' command only scrubs comment data.
+
+**Test Steps:**
+
+1. Open the comments section in the WordPress dashboard and observe the details about the comments, such as content, author, and date.
+2. Open the terminal.
+3. Execute the command 'wp scrub comments'.
+4. Wait for the command to complete. 
+
+**Expected Result:**
+
+Verify that all comment data is removed from the site comment section. 
+
+***
+### Verify that the 'wp scrub all' command scrubs both comment and user data.
+
+**Test Steps:**
+
+1. Open the Users list in the WordPress dashboard and note the details about the users, such as usernames, names, and emails.
+2. Open the Comments section in the WordPress dashboard and observe the details about the comments, such as content, author, and date.
+3. Open the terminal.
+4. Execute the command 'wp scrub all'.
+5. Wait for the command to complete.
+
+
+**Expected Result:**
+
+- Verify that all user details are changed to random values.
+- Ensure that all comment details have been removed from site. 
+
+***
+
+### Verify that the site does not display any fatal errors after executing any 'wp scrub' command.
+
+**Test Steps:**
+
+1. Execute the desired 'wp scrub' command in the terminal.
+2. Navigate to the site's debug log
+3. Verify that no fatal errors are displayed on the site.
+
+**Expected Result:**
+
+The site functions smoothly without displaying any fatal errors after executing the 'wp scrub' command.
+
+
+***
+
+
+
+
 
