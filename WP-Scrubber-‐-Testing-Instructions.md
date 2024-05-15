@@ -38,29 +38,6 @@ To verify that the plugin is installed and ready to use.
 Detailed information such as the name, description, etc., should appear on the screen.
 
 
-***
-
-
-
-
-***
-
-
-### Verify that 'wp scrub users' command only scrub user data. 
-
-**Tests Step - **
-
-
-1. Open Users list in WordPress dashboard and notice the details about the users like username, names, and emails
-2. Open the terminal
-3. Run the command 'wp scrub users'
-4. Wait to complete the command
-
-**Expected Result-**
-
-1. Check all users details changes to some random details. 
-2. Notice that, WP user roles counts should not be changed. 
-
 
 ***
 
